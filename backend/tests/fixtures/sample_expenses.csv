@@ -1,0 +1,21 @@
+Date,Category,Amount,Vendor,Description,Payment Method
+01/04/2026,Rent,85000.00,Sunrise Properties,Office rent April 2026,Bank Transfer
+01/04/2026,Internet,2500.00,Airtel Business,Monthly broadband,Auto Debit
+02/04/2026,Raw Materials,45000.00,ABC Supplies,Component stock,Bank Transfer
+03/04/2026,Electricity,8500.00,BESCOM,March bill payment,UPI
+03/04/2026,Marketing,15000.00,Google Ads,Digital campaign week 1,Card
+04/04/2026,Salaries,250000.00,Payroll,Staff salaries April,Bank Transfer
+04/04/2026,Courier,3200.00,BlueDart,Shipping charges,Cash
+05/04/2026,Raw Materials,22000.00,XYZ Parts,Electronic components,Bank Transfer
+05/04/2026,Tea/Coffee,1800.00,Office Pantry,Monthly pantry supplies,Cash
+06/04/2026,Marketing,8000.00,Instagram Ads,Social media promo,Card
+06/04/2026,Maintenance,5500.00,CleanPro Services,Office cleaning,UPI
+07/04/2026,Software,12000.00,Zoho,Annual subscription renewal,Card
+07/04/2026,Courier,2800.00,Delhivery,Shipping charges,Cash
+08/04/2026,Raw Materials,38000.00,ABC Supplies,Component restock,Bank Transfer
+08/04/2026,Travel,6500.00,MakeMyTrip,Client visit Bangalore,Card
+09/04/2026,Electricity,1200.00,BESCOM,Warehouse power,UPI
+09/04/2026,Stationery,2200.00,Staples India,Office supplies,Cash
+10/04/2026,Marketing,20000.00,Facebook Ads,Campaign week 2,Card
+10/04/2026,Raw Materials,15000.00,XYZ Parts,Urgent order,Bank Transfer
+10/04/2026,Courier,4100.00,BlueDart,Express delivery,Cash

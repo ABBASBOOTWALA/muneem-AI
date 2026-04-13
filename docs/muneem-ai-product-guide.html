@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Muneem AI - Product Guide</title>
+<style>
+  @page { size: A4; margin: 1.5cm; }
+  * { box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding: 40px; color: #1e293b; line-height: 1.6; max-width: 850px; margin: 0 auto; }
+
+  /* Cover */
+  .cover { text-align: center; padding: 60px 20px; background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); color: white; border-radius: 16px; margin-bottom: 40px; page-break-after: always; }
+  .cover h1 { font-size: 48px; margin: 0; letter-spacing: -1px; }
+  .cover .tagline { font-size: 20px; color: #93c5fd; margin: 10px 0 30px; }
+  .cover .subtitle { font-size: 14px; color: #94a3b8; max-width: 500px; margin: 0 auto; }
+
+  h2 { font-size: 24px; color: #1a1a2e; border-bottom: 3px solid #3b82f6; padding-bottom: 8px; margin-top: 40px; page-break-after: avoid; }
+  h3 { font-size: 18px; color: #3b82f6; margin-top: 25px; }
+
+  .problem-box { background: #fef2f2; border: 2px solid #fca5a5; border-radius: 12px; padding: 20px; margin: 20px 0; }
+  .problem-box h3 { color: #dc2626; margin-top: 0; }
+
+  .solution-box { background: #ecfdf5; border: 2px solid #6ee7b7; border-radius: 12px; padding: 20px; margin: 20px 0; }
+  .solution-box h3 { color: #059669; margin-top: 0; }
+
+  .feature-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin: 20px 0; }
+  .feature-card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 15px; }
+  .feature-card .icon { font-size: 24px; margin-bottom: 8px; }
+  .feature-card h4 { margin: 0 0 5px; font-size: 15px; color: #1e293b; }
+  .feature-card p { margin: 0; font-size: 13px; color: #64748b; }
+
+  .how-it-works { counter-reset: step; }
+  .step { display: flex; gap: 15px; margin: 15px 0; align-items: flex-start; }
+  .step::before { counter-increment: step; content: counter(step); background: #3b82f6; color: white; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 14px; flex-shrink: 0; }
+  .step-content h4 { margin: 0; font-size: 15px; }
+  .step-content p { margin: 4px 0 0; font-size: 13px; color: #64748b; }
+
+  .persona { background: white; border: 2px solid #e2e8f0; border-radius: 12px; padding: 20px; margin: 15px 0; }
+  .persona .flag { font-size: 28px; float: left; margin-right: 12px; }
+  .persona h4 { margin: 0 0 5px; font-size: 16px; }
+  .persona .role { color: #3b82f6; font-size: 13px; font-weight: 600; }
+  .persona .quote { font-style: italic; color: #64748b; margin: 8px 0 0; font-size: 14px; border-left: 3px solid #e2e8f0; padding-left: 12px; }
+
+  .pricing-table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+  .pricing-table th { background: #1a1a2e; color: white; padding: 12px; text-align: left; }
+  .pricing-table td { padding: 10px 12px; border-bottom: 1px solid #e2e8f0; font-size: 14px; }
+  .pricing-table tr:hover { background: #f8fafc; }
+  .check { color: #10b981; font-weight: bold; }
+  .dash { color: #cbd5e1; }
+
+  .india-box { background: #fff7ed; border: 2px solid #fdba74; border-radius: 12px; padding: 20px; margin: 15px 0; }
+  .india-box h4 { color: #ea580c; margin: 0 0 10px; }
+
+  .us-box { background: #eff6ff; border: 2px solid #93c5fd; border-radius: 12px; padding: 20px; margin: 15px 0; }
+  .us-box h4 { color: #2563eb; margin: 0 0 10px; }
+
+  .contact-box { background: #1a1a2e; color: white; border-radius: 12px; padding: 30px; text-align: center; margin-top: 40px; }
+  .contact-box h2 { color: #60a5fa; border: none; margin-top: 0; }
+
+  @media print {
+    body { padding: 20px; }
+    .feature-grid { grid-template-columns: 1fr 1fr; }
+    .cover { page-break-after: always; }
+    h2 { page-break-after: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <h1>Muneem AI</h1>
+  <div class="tagline">Your AI Business Advisor. Every Morning.</div>
+  <div class="subtitle">The daily business report your CA would send you - if they worked at 6 AM, never forgot, and cost 100x less. Delivered to your WhatsApp.</div>
+</div>
+
+<h2>The Problem Every Business Owner Knows</h2>
+
+<div class="problem-box">
+  <h3>"How did my business do yesterday?"</h3>
+  <p>This question haunts 63 million SMEs in India and 33 million in the US. The answers are buried in Tally exports, Excel sheets, Google Sheets, and accounting software. By the time someone compiles a report, the day is already over.</p>
+  <ul>
+    <li><strong>Shop owners</strong> check their register manually every night</li>
+    <li><strong>E-commerce sellers</strong> open 5 tabs to see yesterday's numbers</li>
+    <li><strong>Distributors</strong> call their accountant and wait for callbacks</li>
+    <li><strong>Everyone</strong> misses GST deadlines, forgets overdue payments, and discovers stock-outs when customers complain</li>
+  </ul>
+</div>
+
+<div class="solution-box">
+  <h3>Muneem AI: Your morning business briefing - automatically</h3>
+  <p>Connect your data (upload CSV/Excel from Tally, QuickBooks, Zoho - or link Google Sheets). Muneem AI reads your numbers every morning, analyzes everything, and sends you a plain-English report on <strong>WhatsApp</strong> at 8 AM. Like a smart accountant who never sleeps.</p>
+</div>
+
+<h2>What Muneem AI Tells You Every Morning</h2>
+
+<div class="feature-grid">
+  <div class="feature-card">
+    <div class="icon">💰</div>
+    <h4>Sales Summary</h4>
+    <p>Today's revenue, top products, best customers, region-wise breakdown. Compared to yesterday and last month.</p>
+  </div>
+  <div class="feature-card">
+    <div class="icon">📦</div>
+    <h4>Inventory Alerts</h4>
+    <p>Which products are out of stock? What's running low? What should you reorder today based on sales speed?</p>
+  </div>
+  <div class="feature-card">
+    <div class="icon">💳</div>
+    <h4>Payment Tracking</h4>
+    <p>Who owes you money? How long have they owed it? Top defaulters. Upcoming payments due this week.</p>
+  </div>
+  <div class="feature-card">
+    <div class="icon">📊</div>
+    <h4>Expense Watch</h4>
+    <p>Where is money going? Category-wise breakdown. Alerts if any expense spikes above normal levels.</p>
+  </div>
+  <div class="feature-card">
+    <div class="icon">🏦</div>
+    <h4>Cash Flow</h4>
+    <p>Money in vs money out. Will you have enough cash next week? 30-day projection with warnings.</p>
+  </div>
+  <div class="feature-card">
+    <div class="icon">📋</div>
+    <h4>Tax Compliance</h4>
+    <p><strong>India:</strong> GSTR-1, GSTR-3B, TDS deadlines, advance tax reminders.<br><strong>US:</strong> Quarterly tax, 1099 tracking, state sales tax.</p>
+  </div>
+  <div class="feature-card">
+    <div class="icon">📈</div>
+    <h4>Trend Insights</h4>
+    <p>"Revenue is up 15% this week" or "Tuesday sales are consistently low." AI spots patterns you'd miss.</p>
+  </div>
+  <div class="feature-card">
+    <div class="icon">🎯</div>
+    <h4>Custom KPIs</h4>
+    <p>Define your own metrics: "Revenue per customer", "Repeat rate", "Average order value." Track them daily.</p>
+  </div>
+</div>
+
+<h2>How It Works (5 Minutes to Set Up)</h2>
+
+<div class="how-it-works">
+  <div class="step">
+    <div class="step-content">
+      <h4>Upload Your Data</h4>
+      <p>Export from Tally, QuickBooks, Zoho, or any software as CSV/Excel. Or connect Google Sheets directly. Drag and drop - done.</p>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-content">
+      <h4>Smart Column Mapping</h4>
+      <p>Muneem AI reads your column names and automatically figures out what's a date, what's an amount, what's a product name. You just confirm with one click.</p>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-content">
+      <h4>Choose What You Want to Track</h4>
+      <p>Sales? Inventory? Payments? GST? Pick the modules relevant to your business. Set your thresholds (e.g., "alert me if stock goes below 10 units").</p>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-content">
+      <h4>Add Your WhatsApp Number</h4>
+      <p>Also works with Email, SMS, and Slack. Tell it when to send - 8 AM? 7 AM? Your call.</p>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-content">
+      <h4>Wake Up to Your Report</h4>
+      <p>Every morning, a clean summary on WhatsApp. "Good day - revenue up 12%. 2 products need restocking. GSTR-1 due in 3 days." That's it.</p>
+    </div>
+  </div>
+</div>
+
+<h2>Built for Indian and American Businesses</h2>
+
+<div class="india-box">
+  <h4>🇮🇳 For Indian Businesses</h4>
+  <ul style="margin:0; padding-left: 20px; font-size: 14px;">
+    <li>Amounts in <strong>₹ with lakhs and crores</strong> (₹12.5L, ₹1.2Cr)</li>
+    <li>Date format: DD/MM/YYYY (Indian standard)</li>
+    <li>GST compliance: GSTR-1 (11th), GSTR-3B (20th), TDS (7th) deadline alerts</li>
+    <li>Advance tax installment reminders (June, Sept, Dec, March)</li>
+    <li>MSME payment compliance (45-day rule for vendor payments)</li>
+    <li>Works with Tally, Vyapar, Zoho Books exports</li>
+    <li>Fiscal year: April to March</li>
+  </ul>
+</div>
+
+<div class="us-box">
+  <h4>🇺🇸 For American Businesses</h4>
+  <ul style="margin:0; padding-left: 20px; font-size: 14px;">
+    <li>Amounts in <strong>$ with K/M/B</strong> ($125K, $1.2M)</li>
+    <li>Date format: MM/DD/YYYY (US standard)</li>
+    <li>Quarterly estimated tax reminders (April 15, June 15, Sept 15, Jan 15)</li>
+    <li>State sales tax tracking across multiple states</li>
+    <li>1099 threshold tracking ($600) for contractor payments</li>
+    <li>Works with QuickBooks, Xero, Wave exports</li>
+    <li>Fiscal year: January to December</li>
+  </ul>
+</div>
+
+<h2>Who Is This For?</h2>
+
+<div class="persona">
+  <div class="flag">🇮🇳</div>
+  <h4>Rajesh - Electronics Wholesaler, Delhi</h4>
+  <div class="role">Annual turnover: ₹8 Cr | 200+ SKUs | 3 godowns</div>
+  <div class="quote">"My muneem gives me numbers at 7 PM. By then I've already made bad decisions. I need this at 8 AM."</div>
+</div>
+
+<div class="persona">
+  <div class="flag">🇮🇳</div>
+  <h4>Priya - D2C Skincare Brand, Bangalore</h4>
+  <div class="role">Sells on Shopify + Amazon | 50 products | Growing 30% MoM</div>
+  <div class="quote">"I check 5 dashboards every morning. I just want ONE message telling me what happened and what to do."</div>
+</div>
+
+<div class="persona">
+  <div class="flag">🇺🇸</div>
+  <h4>Mike - E-commerce Store, Austin TX</h4>
+  <div class="role">Shopify store | $1.2M annual | Sells in 12 states</div>
+  <div class="quote">"I missed my Q3 estimated tax payment last year. Cost me $400 in penalties. Never again."</div>
+</div>
+
+<div class="persona">
+  <div class="flag">🇺🇸</div>
+  <h4>Sarah - Restaurant Chain, NYC</h4>
+  <div class="role">3 locations | 85 employees | $3.5M annual</div>
+  <div class="quote">"I need to know yesterday's cash position before I approve today's vendor payments."</div>
+</div>
+
+<h2>What a Report Looks Like</h2>
+<div style="background: #f0fdf4; border: 2px solid #86efac; border-radius: 12px; padding: 20px; margin: 20px 0; font-family: monospace; font-size: 13px; white-space: pre-wrap; line-height: 1.8;">🟢 <strong>Good day</strong> - Revenue up 12% vs yesterday
+
+<strong>KEY HIGHLIGHTS:</strong>
+• Today's revenue: ₹18,850 (3 orders, AOV ₹6,283)
+• Top seller: Wireless Mouse - ₹7,650 (Rahul Sharma)
+• MTD revenue: ₹2,18,720 - on track for ₹6.5L this month
+• GST collected today: ₹3,357
+
+⚠️ <strong>ALERTS:</strong>
+🔴 GSTR-1 filing due TOMORROW (April 11)
+🟡 PF/ESI deposit due in 5 days (April 15)
+
+<strong>NUMBERS:</strong>
+• Revenue today: ₹18,850 | Week: ₹1,19,722
+• Orders: 3 | Avg order: ₹6,283
+• Top region: North (₹7,650)
+• Discounts given: ₹200
+
+📈 Revenue trending up 8% week-over-week.</div>
+
+<h2>Delivery Channels</h2>
+
+<table class="pricing-table">
+  <tr><th>Channel</th><th>Best For</th><th>Format</th></tr>
+  <tr><td><strong>WhatsApp</strong></td><td>Quick daily scan on your phone</td><td>Short summary + alerts + key numbers</td></tr>
+  <tr><td><strong>Email</strong></td><td>Detailed review, share with team</td><td>Full HTML report with charts + PDF attachment</td></tr>
+  <tr><td><strong>SMS</strong></td><td>Critical alerts only</td><td>Ultra-short: "Revenue ₹18.8K. GSTR-1 due tomorrow."</td></tr>
+  <tr><td><strong>Slack</strong></td><td>Team visibility</td><td>Rich formatted message in your #reports channel</td></tr>
+</table>
+
+<h2>Security & Privacy</h2>
+<ul style="font-size: 14px;">
+  <li><strong>Your data stays yours.</strong> Self-hosted option available - run on your own server.</li>
+  <li>All data encrypted in transit (TLS) and at rest</li>
+  <li>Multi-tenant isolation - no business can see another's data</li>
+  <li>API keys encrypted, never logged</li>
+  <li>Compliant with India's DPDPA 2023 and US CCPA</li>
+</ul>
+
+<div class="contact-box">
+  <h2>Ready to Meet Your AI Muneem?</h2>
+  <p style="font-size: 16px; color: #93c5fd;">Stop guessing. Start knowing.</p>
+  <p style="font-size: 14px; color: #94a3b8; margin-top: 20px;">5-minute setup. No credit card. Works with your existing data.</p>
+</div>
+
+</body>
+</html>

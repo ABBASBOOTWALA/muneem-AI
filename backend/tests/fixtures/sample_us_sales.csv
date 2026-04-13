@@ -1,0 +1,23 @@
+Date,Product Name,Category,Quantity,Unit Price,Total Amount,Customer Name,Region,State,Discount,Sales Tax
+04/01/2026,Standing Desk,Furniture,2,599.99,1199.98,John Smith,Northeast,NY,0,107.40
+04/01/2026,Ergonomic Chair,Furniture,1,449.00,449.00,Sarah Johnson,Southeast,FL,0,0.00
+04/01/2026,Wireless Keyboard,Electronics,5,79.99,399.95,Mike Chen,West,CA,20.00,35.10
+04/02/2026,Monitor 27in,Electronics,3,329.99,989.97,Emily Davis,Midwest,IL,50.00,86.87
+04/02/2026,USB-C Dock,Accessories,8,69.99,559.92,John Smith,Northeast,NY,0,50.15
+04/02/2026,Webcam 4K,Electronics,2,149.99,299.98,Lisa Wang,West,CA,0,26.25
+04/03/2026,Standing Desk,Furniture,1,599.99,599.99,Robert Brown,Southeast,TX,0,49.50
+04/03/2026,Desk Mat,Accessories,10,29.99,299.90,Sarah Johnson,Southeast,FL,0,0.00
+04/03/2026,Wireless Keyboard,Electronics,3,79.99,239.97,Tom Wilson,Northeast,NJ,0,15.84
+04/04/2026,Ergonomic Chair,Furniture,2,449.00,898.00,Mike Chen,West,CA,100.00,69.65
+04/04/2026,Monitor 27in,Electronics,1,329.99,329.99,Anna Lee,Midwest,OH,0,24.75
+04/05/2026,USB-C Dock,Accessories,12,69.99,839.88,Emily Davis,Midwest,IL,0,73.74
+04/05/2026,Standing Desk,Furniture,3,599.99,1799.97,Lisa Wang,West,CA,150.00,144.15
+04/06/2026,Webcam 4K,Electronics,4,149.99,599.96,Robert Brown,Southeast,TX,0,49.50
+04/06/2026,Wireless Keyboard,Electronics,6,79.99,479.94,John Smith,Northeast,NY,0,42.95
+04/07/2026,Desk Mat,Accessories,15,29.99,449.85,Tom Wilson,Northeast,NJ,0,29.69
+04/07/2026,USB-C Dock,Accessories,5,69.99,349.95,Sarah Johnson,Southeast,FL,0,0.00
+04/08/2026,Ergonomic Chair,Furniture,1,449.00,449.00,Anna Lee,Midwest,OH,0,33.68
+04/08/2026,Monitor 27in,Electronics,2,329.99,659.98,Mike Chen,West,CA,0,57.72
+04/09/2026,Standing Desk,Furniture,2,599.99,1199.98,Emily Davis,Midwest,IL,0,105.30
+04/10/2026,Webcam 4K,Electronics,3,149.99,449.97,Lisa Wang,West,CA,0,39.37
+04/10/2026,Wireless Keyboard,Electronics,4,79.99,319.96,Robert Brown,Southeast,TX,0,26.40
